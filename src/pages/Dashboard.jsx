@@ -11,8 +11,38 @@ export default function Dashboard(){
     )
 }*/
 
+/*import { Link } from 'react-router-dom';
+import { menu } from '../menu';
+<<<<<<< HEAD
+import LiveClock from '../components/LiveClock';
+=======
+import TaskList from '../components/TaskList';
+>>>>>>> origin/feature-jonathan-lista-tareas
+
+export default function Dashboard() {
+  return (
+    <main style={{ padding: '20px' }}>
+      <h1>Dashboard colaborativo</h1>
+
+      {/* Funcionalidad desarrollada por Jonathan *//*}
+<<<<<<< HEAD
+      <LiveClock />
+=======
+      <TaskList />
+>>>>>>> origin/feature-jonathan-lista-tareas
+
+      {menu.map(({ to, label }) => (
+        <Link key={to} to={to}>
+          <button type="button">{label}</button>
+        </Link>
+      ))}
+    </main>
+  );
+}*/
+
 import { Link } from 'react-router-dom';
 import { menu } from '../menu';
+import TaskList from '../components/TaskList';
 import LiveClock from '../components/LiveClock';
 
 export default function Dashboard() {
@@ -20,7 +50,8 @@ export default function Dashboard() {
     <main style={{ padding: '20px' }}>
       <h1>Dashboard colaborativo</h1>
 
-      {/* Funcionalidad desarrollada por Jonathan */}
+      {/* Funcionalidades desarrolladas por Jonathan */}
+      <TaskList />
       <LiveClock />
 
       {menu.map(({ to, label }) => (
